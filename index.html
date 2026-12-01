@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rahul Srivastava</title>
+  <meta name="description" content="Rahul Srivastava — software engineer building LLM-powered agents and AI-driven backend systems. Agent orchestration, tool calling, structured outputs, and LLM evaluation. Python · TypeScript · PostgreSQL · AWS." />
+
+  <meta property="og:title" content="Rahul Srivastava" />
+  <meta property="og:description" content="LLM-powered agents and AI-driven backends. Agent orchestration, tool calling, structured outputs, LLM evaluation. Python · TypeScript · PostgreSQL · AWS." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=3" />
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="stylesheet" href="styles.css?v=49" />
+</head>
+<body>
+  <!-- ============ INTRO LOADER ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__row">
+      <span class="loader__name">Rahul Srivastava</span>
+      <span class="loader__count"><span id="loaderCount">0</span><i>%</i></span>
+    </div>
+    <div class="loader__bar"><span id="loaderBar"></span></div>
+  </div>
+
+  <div class="page" id="top">
+
+    <!-- ============ NAV ============ -->
+    <header class="nav">
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#work">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#toolkit">Toolkit</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#contact" class="btn btn--dark"><span class="nav__lets">Let's </span>talk</a>
+    </header>
+
+    <main>
+
+      <!-- ============ HERO ============ -->
+      <section class="hero">
+        <div class="hero__id">
+          <div>
+            <p class="hero__im">I'M</p>
+            <h1 class="hero__name">Rahul<br />Srivastava</h1>
+          </div>
+        </div>
+        <div class="hero__side">
+          <svg class="hero__badge" viewBox="0 0 64 64" role="img" aria-label="Rahul Srivastava logo"><rect width="64" height="64" rx="14" fill="#121412"/><path transform="translate(-2 0)" fill="#F4F1E8" fill-rule="evenodd" d="M18 14H34C42 14 46 19 46 25C46 30 43 33.5 38.5 35L47 50H37L30 36.5H27.5V50H18ZM27.5 22V29H33C35.5 29 37 27.5 37 25.5C37 23.5 35.5 22 33 22Z"/><circle class="node" cx="50" cy="15" r="6" fill="#2a63f0"/></svg>
+          <p class="hero__tag">Agentic AI engineer. I build LLM agents and the backends behind them.</p>
+        </div>
+      </section>
+
+      <!-- ============ FEATURED ============ -->
+      <section class="featured" aria-label="Featured">
+        <div class="featured__side">
+          <p class="mono-b">AGENTS / TOOL CALLING</p>
+          <a href="#work" class="u">Explore the work</a>
+        </div>
+        <div class="featured__panel">
+          <div>
+            <p class="featured__title">Agents that<br /><span>finish the job</span></p>
+            <p class="featured__sub">Plan. Call tools. Check. Retry.</p>
+          </div>
+          <ol class="trace" aria-label="Example agent run">
+            <li><span>1&nbsp; plan_task()</span><b class="ok">ok</b></li>
+            <li><span>2&nbsp; search_tool()</span><b class="ok">ok</b></li>
+            <li><span>3&nbsp; draft_outreach()</span><b class="ok">ok</b></li>
+            <li class="run"><span>4&nbsp; eval_output()</span><b>running</b></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============ STATS ============ -->
+      <section class="sec" id="numbers">
+        <header class="sec__head">
+          <h2><i aria-hidden="true"></i>Stats</h2>
+        </header>
+        <div class="stats">
+          <div class="stat"><b>3</b><span>Roles</span></div>
+          <div class="stat stat--dark"><b>10,000<em>+</em></b><span>Samples refined</span></div>
+          <div class="stat"><b>4</b><span>Projects shipped</span></div>
+          <div class="stat stat--dark"><b>50<em>+</em></b><span>Daily users</span></div>
+          <div class="stat"><b>30<em>%</em></b><span>Less manual work</span></div>
+          <div class="stat stat--dark"><b>20<em>%</em></b><span>Faster queries</span></div>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section class="sec sec--tight" id="about">
+        <header class="sec__head">
+          <h2><i aria-hidden="true"></i>About</h2>
+        </header>
+        <div class="about">
+          <p class="about__lead">I build LLM agents that plan, call tools and return results I can test.</p>
+          <div class="about__grid">
+            <div>
+              <h3>What I do</h3>
+              <p>Agent orchestration, tool calling, LLM evaluation. Python, TypeScript, PostgreSQL, AWS.</p>
+            </div>
+            <div>
+              <h3>What I've shipped</h3>
+              <p>A <strong>job-search agent</strong>, a <strong>multi-agent review panel</strong>, a <strong>local assignment agent</strong> and a <strong>finance tracker</strong>.</p>
+            </div>
+            <div>
+              <h3>Where it started</h3>
+              <p>Model training at Outlier AI, then a RAG finance chatbot at Serenico Labs.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CAPABILITIES ============ -->
+      <section class="sec sec--tight" id="capabilities">
+        <header class="sec__head">
+          <h2><i aria-hidden="true"></i>Capabilities</h2>
+        </header>
+        <div class="cap">
+          <article class="cap__card">
+            <div class="cap__art cap__art--code" aria-hidden="true">
+              <code><span class="c-dim">tools</span> = [search, sql, email]</code>
+              <code>agent.<span class="c-hi">plan</span>(goal)</code>
+              <code>agent.<span class="c-hi">act</span>()</code>
+              <code>agent.<span class="c-hi">verify</span>()</code>
+            </div>
+            <h3>Agents</h3>
+            <p>Orchestration with LangGraph.</p>
+          </article>
+          <article class="cap__card">
+            <div class="cap__art cap__art--rag" aria-hidden="true">
+              <i style="--w:92%"></i><i style="--w:68%"></i><i style="--w:80%"></i><i style="--w:54%"></i><i style="--w:74%"></i>
+            </div>
+            <h3>Retrieval &amp; RAG</h3>
+            <p>Answers grounded in real data.</p>
+          </article>
+          <article class="cap__card">
+            <div class="cap__art cap__art--eval" aria-hidden="true">
+              <i style="--h:38%"></i><i style="--h:58%"></i><i style="--h:76%"></i><i style="--h:92%"></i>
+            </div>
+            <h3>Evaluation</h3>
+            <p>Tests for model quality.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ WORK ============ -->
+      <section class="sec sec--dark" id="work">
+        <header class="sec__head">
+          <h2><i aria-hidden="true"></i>Projects</h2>
+        </header>
+
+        <article class="case" id="p-doorknock">
+          <div class="case__top">
+            <h3>Doorknock</h3>
+            <p class="case__cat">// Agentic AI<br />// Solo build</p>
+          </div>
+          <p class="case__lead">Find the right person. Knock with a real reason.</p>
+          <p class="case__body">An AI job-search agent. Reads 200+ job boards, scores every match with a reason, finds who to contact, and drafts emails backed by quotes.</p>
+          <ul class="case__pts">
+            <li>Every email claim is checked in code against a verbatim quote.</li>
+            <li>Drafts only. Nothing is ever sent automatically.</li>
+            <li>Per-task model routing with automatic fallbacks, and 150 automated tests.</li>
+          </ul>
+          <img class="shot" src="img/doorknock-landing.webp" width="1600" height="815" decoding="async" alt="Doorknock home page: the headline 'Find the right person. Knock with a real reason.', a four-step flow from resume to scored matches to a person to a draft, and three trust points: drafts only, facts you can check, scores that explain themselves." />
+          <ul class="tags">
+            <li>Python</li><li>FastAPI</li><li>React</li><li>TypeScript</li><li>SQLite</li><li>Docker</li><li>OpenRouter</li><li>Render</li><li>pytest</li>
+          </ul>
+          <div class="case__links">
+            <a class="case__link" href="https://doorknock-1kn9.onrender.com" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+            <a class="case__link" href="https://github.com/rider-codes/doorknock" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+          <p class="case__note">It runs on free hosting, so the first visit after a quiet spell can take about a minute to wake.</p>
+        </article>
+
+        <article class="case" id="p-jury">
+          <div class="case__top">
+            <h3>Project Jury</h3>
+            <p class="case__cat">// Multi-agent<br />// LangGraph</p>
+          </div>
+          <p class="case__body">A panel of six LLM reviewer personas that read a GitHub repo and live site, debate, and return useful / unsure / not useful verdicts with reasons.</p>
+          <ul class="case__pts">
+            <li>A model-free verifier checks every claim's quoted file or demo step and drops any it cannot find.</li>
+            <li>The debate runs in a LangGraph graph with a code-based router, under a per-review token budget.</li>
+            <li>169 automated tests and an eval set of 3 cases run against real models.</li>
+          </ul>
+          <img class="shot" src="img/project-jury-landing.webp?v=2" width="1600" height="813" decoding="async" alt="Project Jury home page: the headline 'Is your project useful? Ask a jury.' above six illustrated AI reviewers, from senior engineer to open-source maintainer, linked to a GitHub repo they read." />
+          <ul class="tags">
+            <li>Python</li><li>FastAPI</li><li>LangGraph</li><li>SQLite</li><li>Next.js</li><li>Docker</li>
+          </ul>
+          <div class="case__links">
+            <a class="case__link" href="https://project-jury.onrender.com/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+            <a class="case__link" href="https://github.com/rider-codes/project-jury" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="case" id="p-taskwrite">
+          <div class="case__top">
+            <h3>TaskWrite</h3>
+            <p class="case__cat">// Agentic AI<br />// Local-first</p>
+          </div>
+          <p class="case__body">A local, open-source agent that reads an assignment, lists every requirement, and completes it only after you approve the plan.</p>
+          <ul class="case__pts">
+            <li>Approvals, step budgets and an SSRF guard are enforced in backend code, not prompts.</li>
+            <li>Gmail drafts and Google Docs through MCP, with only a draft tool and a create tool exposed.</li>
+            <li>420+ automated tests and 30 synthetic evaluation cases.</li>
+          </ul>
+          <img class="shot" src="img/taskwrite-landing.webp" width="1600" height="815" decoding="async" alt="TaskWrite home page: the headline 'Let TaskWrite complete it.' surrounded by cards for an assignment, a plan step waiting for approval, a step budget, tool toggles, generated code and an email saved as a draft only." />
+          <ul class="tags">
+            <li>Python</li><li>FastAPI</li><li>LangGraph</li><li>MCP</li><li>SQLite</li><li>Docker</li>
+          </ul>
+          <div class="case__links">
+            <a class="case__link" href="https://task-write.vercel.app/" target="_blank" rel="noopener noreferrer">Website ↗</a>
+            <a class="case__link" href="https://github.com/rider-codes/TaskWrite" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="case" id="p-ledgerline">
+          <div class="case__top">
+            <h3>Ledgerline</h3>
+            <p class="case__cat">// RAG &amp; evals<br />// Local-first</p>
+          </div>
+          <p class="case__body">A local-first finance tracker with CSV import, auto-categorization that learns from corrections, a dashboard and a spending assistant.</p>
+          <ul class="case__pts">
+            <li>Retrieval tuned on a hand-labelled 50-question eval: recall@20 from 0.75 to 0.93 on held-out questions.</li>
+            <li>Public demo with a private sandbox per visitor, and 54 automated tests.</li>
+          </ul>
+          <img class="shot" src="img/ledgerline-landing.webp" width="1600" height="815" decoding="async" alt="Ledgerline home page: the headline 'See where your money went. Just ask.' beside a dashboard with monthly spending bars, a category breakdown and recent transactions." />
+          <ul class="tags">
+            <li>Node.js</li><li>Express</li><li>SQLite</li><li>JavaScript</li><li>Ollama</li>
+          </ul>
+          <div class="case__links">
+            <a class="case__link" href="https://ledgerline-iglk.onrender.com/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+            <a class="case__link" href="https://github.com/rider-codes/ledgerline" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+
+        <figure class="viz">
+          <svg viewBox="0 0 800 360" role="img" aria-label="Diagram: an agent connected to RAG, MCP, tools and evals">
+            <g class="viz__lines" fill="none" stroke="#2A63F0" stroke-width="3">
+              <path d="M330 180 C 250 180, 230 90, 190 90"/>
+              <path d="M330 180 C 250 180, 230 270, 190 270"/>
+              <path d="M470 180 C 550 180, 570 90, 610 90"/>
+              <path d="M470 180 C 550 180, 570 270, 610 270"/>
+            </g>
+            <g font-family="IBM Plex Mono, monospace" font-size="24" font-weight="600" text-anchor="middle">
+              <g class="viz__node"><rect x="60" y="62" width="130" height="56" rx="12" fill="#121412" stroke="#454A45" stroke-width="3"/><text x="125" y="98" fill="#F4F1E8">RAG</text></g>
+              <g class="viz__node"><rect x="60" y="242" width="130" height="56" rx="12" fill="#121412" stroke="#454A45" stroke-width="3"/><text x="125" y="278" fill="#F4F1E8">MCP</text></g>
+              <g class="viz__node"><rect x="610" y="62" width="130" height="56" rx="12" fill="#121412" stroke="#454A45" stroke-width="3"/><text x="675" y="98" fill="#F4F1E8">TOOLS</text></g>
+              <g class="viz__node"><rect x="610" y="242" width="130" height="56" rx="12" fill="#121412" stroke="#454A45" stroke-width="3"/><text x="675" y="278" fill="#F4F1E8">EVALS</text></g>
+              <g class="viz__core"><rect x="330" y="148" width="140" height="64" rx="14" fill="#2A63F0"/><text x="400" y="188" fill="#FFFFFF">AGENT</text></g>
+            </g>
+          </svg>
+          <figcaption>RAG · MCP · Evals</figcaption>
+        </figure>
+      </section>
+
+            <!-- ============ ACTIVITY ============ -->
+      <section class="sec" id="activity">
+        <header class="sec__head">
+          <h2><i aria-hidden="true"></i>Build log</h2>
+          <a href="https://github.com/rider-codes" class="u sec__more" target="_blank" rel="noopener noreferrer">@rider-codes on GitHub ↗</a>
+        </header>
+        <div class="gh" id="gh" data-weeks="12">
+          <ul class="bl__kpis">
+            <li><b>34k<em>+</em></b><span>Lines of code</span></li>
+            <li><b>790<em>+</em></b><span>Automated tests</span></li>
+            <li><b>4</b><span>Live projects</span></li>
+            <li><b data-gh="total">103</b><span>GitHub contributions, last year</span></li>
+          </ul>
+          <div class="bl__split">
+            <div class="bl__panel">
+              <p class="bl__label">Code by project</p>
+              <ol class="bl__bars">
+              <li><a href="#p-taskwrite">TaskWrite</a><span class="bl__track"><i style="--v:1.000"></i></span><b>10,368</b><em>420+ tests</em></li>
+              <li><a href="#p-jury">Project Jury</a><span class="bl__track"><i style="--v:0.809"></i></span><b>8,388</b><em>169 tests</em></li>
+              <li><a href="#p-doorknock">Doorknock</a><span class="bl__track"><i style="--v:0.804"></i></span><b>8,334</b><em>150 tests</em></li>
+              <li><a href="#p-ledgerline">Ledgerline</a><span class="bl__track"><i style="--v:0.668"></i></span><b>6,928</b><em>54 tests</em></li>
+              </ol>
+              <p class="bl__note">Non-blank lines in each public repo, excluding lock files and design mockups.</p>
+            </div>
+            <div class="bl__panel">
+              <p class="bl__label">Last 12 weeks <span class="bl__mini"><b data-gh="streak">8</b>-day streak · best day <b data-gh="best">28</b></span></p>
+              <div class="gh__scroll">
+                <div class="gh__chart">
+                  <div class="gh__months" aria-hidden="true"></div>
+                  <div class="gh__days" aria-hidden="true"><span>Mon</span><span>Wed</span><span>Fri</span></div>
+                  <div class="gh__grid" role="img" aria-label="GitHub contributions over the last 12 weeks"></div>
+                </div>
+              </div>
+              <p class="gh__legend" aria-hidden="true">Less <i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> More</p>
+            </div>
+          </div>
+          <script type="application/json" id="gh-data">{"user":"rider-codes","total":103,"days":[["2025-11-16",0,0],["2025-11-17",0,0],["2025-11-18",0,0],["2025-11-19",0,0],["2025-11-20",0,0],["2025-11-21",0,0],["2025-11-22",0,0],["2025-11-23",0,0],["2025-11-24",0,0],["2025-11-25",0,0],["2025-11-26",0,0],["2025-11-27",0,0],["2025-11-28",0,0],["2025-11-29",0,0],["2025-11-30",0,0],["2025-12-01",0,0],["2025-12-02",0,0],["2025-12-03",0,0],["2025-12-04",0,0],["2025-12-05",0,0],["2025-12-06",0,0],["2025-12-07",0,0],["2025-12-08",0,0],["2025-12-09",0,0],["2025-12-10",0,0],["2025-12-11",0,0],["2025-12-12",0,0],["2025-12-13",0,0],["2025-12-14",0,0],["2025-12-15",0,0],["2025-12-16",0,0],["2025-12-17",0,0],["2025-12-18",0,0],["2025-12-19",0,0],["2025-12-20",0,0],["2025-12-21",0,0],["2025-12-22",0,0],["2025-12-23",0,0],["2025-12-24",0,0],["2025-12-25",0,0],["2025-12-26",0,0],["2025-12-27",0,0],["2025-12-28",0,0],["2025-12-29",0,0],["2025-12-30",0,0],["2025-12-31",0,0],["2026-01-01",0,0],["2026-01-02",0,0],["2026-01-03",0,0],["2026-01-04",0,0],["2026-01-05",0,0],["2026-01-06",0,0],["2026-01-07",0,0],["2026-01-08",0,0],["2026-01-09",0,0],["2026-01-10",0,0],["2026-01-11",0,0],["2026-01-12",0,0],["2026-01-13",0,0],["2026-01-14",0,0],["2026-01-15",0,0],["2026-01-16",0,0],["2026-01-17",0,0],["2026-01-18",0,0],["2026-01-19",0,0],["2026-01-20",0,0],["2026-01-21",0,0],["2026-01-22",0,0],["2026-01-23",0,0],["2026-01-24",0,0],["2026-01-25",0,0],["2026-01-26",0,0],["2026-01-27",0,0],["2026-01-28",0,0],["2026-01-29",0,0],["2026-01-30",0,0],["2026-01-31",0,0],["2026-02-01",0,0],["2026-02-02",0,0],["2026-02-03",0,0],["2026-02-04",0,0],["2026-02-05",0,0],["2026-02-06",0,0],["2026-02-07",0,0],["2026-02-08",0,0],["2026-02-09",0,0],["2026-02-10",0,0],["2026-02-11",0,0],["2026-02-12",0,0],["2026-02-13",0,0],["2026-02-14",0,0],["2026-02-15",0,0],["2026-02-16",0,0],["2026-02-17",0,0],["2026-02-18",0,0],["2026-02-19",0,0],["2026-02-20",0,0],["2026-02-21",0,0],["2026-02-22",0,0],["2026-02-23",0,0],["2026-02-24",0,0],["2026-02-25",0,0],["2026-02-26",0,0],["2026-02-27",0,0],["2026-02-28",0,0],["2026-03-01",0,0],["2026-03-02",0,0],["2026-03-03",0,0],["2026-03-04",0,0],["2026-03-05",0,0],["2026-03-06",0,0],["2026-03-07",0,0],["2026-03-08",0,0],["2026-03-09",0,0],["2026-03-10",0,0],["2026-03-11",0,0],["2026-03-12",0,0],["2026-03-13",0,0],["2026-03-14",0,0],["2026-03-15",0,0],["2026-03-16",0,0],["2026-03-17",0,0],["2026-03-18",0,0],["2026-03-19",0,0],["2026-03-20",0,0],["2026-03-21",0,0],["2026-03-22",0,0],["2026-03-23",0,0],["2026-03-24",0,0],["2026-03-25",0,0],["2026-03-26",0,0],["2026-03-27",0,0],["2026-03-28",0,0],["2026-03-29",0,0],["2026-03-30",0,0],["2026-03-31",0,0],["2026-04-01",2,1],["2026-04-02",2,1],["2026-04-03",0,0],["2026-04-04",0,0],["2026-04-05",0,0],["2026-04-06",0,0],["2026-04-07",0,0],["2026-04-08",0,0],["2026-04-09",0,0],["2026-04-10",0,0],["2026-04-11",0,0],["2026-04-12",1,1],["2026-04-13",2,1],["2026-04-14",0,0],["2026-04-15",0,0],["2026-04-16",0,0],["2026-04-17",0,0],["2026-04-18",0,0],["2026-04-19",0,0],["2026-04-20",0,0],["2026-04-21",0,0],["2026-04-22",0,0],["2026-04-23",0,0],["2026-04-24",0,0],["2026-04-25",0,0],["2026-04-26",0,0],["2026-04-27",1,1],["2026-04-28",1,1],["2026-04-29",0,0],["2026-04-30",0,0],["2026-05-01",0,0],["2026-05-02",0,0],["2026-05-03",0,0],["2026-05-04",0,0],["2026-05-05",0,0],["2026-05-06",0,0],["2026-05-07",0,0],["2026-05-08",0,0],["2026-05-09",0,0],["2026-05-10",0,0],["2026-05-11",0,0],["2026-05-12",0,0],["2026-05-13",0,0],["2026-05-14",0,0],["2026-05-15",0,0],["2026-05-16",0,0],["2026-05-17",0,0],["2026-05-18",0,0],["2026-05-19",0,0],["2026-05-20",0,0],["2026-05-21",0,0],["2026-05-22",0,0],["2026-05-23",0,0],["2026-05-24",0,0],["2026-05-25",0,0],["2026-05-26",0,0],["2026-05-27",0,0],["2026-05-28",0,0],["2026-05-29",0,0],["2026-05-30",0,0],["2026-05-31",0,0],["2026-06-01",0,0],["2026-06-02",0,0],["2026-06-03",0,0],["2026-06-04",0,0],["2026-06-05",0,0],["2026-06-06",0,0],["2026-06-07",0,0],["2026-06-08",0,0],["2026-06-09",0,0],["2026-06-10",0,0],["2026-06-11",0,0],["2026-06-12",0,0],["2026-06-13",0,0],["2026-06-14",0,0],["2026-06-15",0,0],["2026-06-16",0,0],["2026-06-17",0,0],["2026-06-18",0,0],["2026-06-19",0,0],["2026-06-20",0,0],["2026-06-21",0,0],["2026-06-22",0,0],["2026-06-23",0,0],["2026-06-24",0,0],["2026-06-25",0,0],["2026-06-26",0,0],["2026-06-27",0,0],["2026-06-28",0,0],["2026-06-29",0,0],["2026-06-30",0,0],["2026-07-01",0,0],["2026-07-02",0,0],["2026-07-03",0,0],["2026-07-04",0,0],["2026-07-05",0,0],["2026-07-06",0,0],["2026-07-07",0,0],["2026-07-08",0,0],["2026-07-09",0,0],["2026-07-10",0,0],["2026-07-11",0,0],["2026-07-12",0,0],["2026-07-13",0,0],["2026-07-14",0,0],["2026-07-15",0,0],["2026-07-16",0,0],["2026-07-17",0,0],["2026-07-18",0,0],["2026-07-19",0,0],["2026-07-20",0,0],["2026-07-21",0,0],["2026-07-22",0,0],["2026-07-23",0,0],["2026-07-24",0,0],["2026-07-25",0,0],["2026-07-26",0,0],["2026-07-27",0,0],["2026-07-28",0,0],["2026-07-29",0,0],["2026-07-30",0,0],["2026-07-31",0,0],["2026-08-01",0,0],["2026-08-02",0,0],["2026-08-03",0,0],["2026-08-04",0,0],["2026-08-05",0,0],["2026-08-06",0,0],["2026-08-07",0,0],["2026-08-08",0,0],["2026-08-09",0,0],["2026-08-10",0,0],["2026-08-11",0,0],["2026-08-12",0,0],["2026-08-13",0,0],["2026-08-14",0,0],["2026-08-15",0,0],["2026-08-16",0,0],["2026-08-17",0,0],["2026-08-18",0,0],["2026-08-19",0,0],["2026-08-20",0,0],["2026-08-21",0,0],["2026-08-22",0,0],["2026-08-23",0,0],["2026-08-24",0,0],["2026-08-25",0,0],["2026-08-26",0,0],["2026-08-27",0,0],["2026-08-28",0,0],["2026-08-29",0,0],["2026-08-30",0,0],["2026-08-31",0,0],["2026-09-01",0,0],["2026-09-02",0,0],["2026-09-03",0,0],["2026-09-04",0,0],["2026-09-05",0,0],["2026-09-06",0,0],["2026-09-07",0,0],["2026-09-08",0,0],["2026-09-09",0,0],["2026-09-10",1,1],["2026-09-11",0,0],["2026-09-12",0,0],["2026-09-13",0,0],["2026-09-14",0,0],["2026-09-15",0,0],["2026-09-16",0,0],["2026-09-17",0,0],["2026-09-18",0,0],["2026-09-19",0,0],["2026-09-20",0,0],["2026-09-21",0,0],["2026-09-22",0,0],["2026-09-23",0,0],["2026-09-24",0,0],["2026-09-25",0,0],["2026-09-26",0,0],["2026-09-27",0,0],["2026-09-28",0,0],["2026-09-29",0,0],["2026-09-30",0,0],["2026-10-01",0,0],["2026-10-02",0,0],["2026-10-03",0,0],["2026-10-04",0,0],["2026-10-05",0,0],["2026-10-06",0,0],["2026-10-07",0,0],["2026-10-08",1,1],["2026-10-09",3,2],["2026-10-10",0,0],["2026-10-11",0,0],["2026-10-12",0,0],["2026-10-13",0,0],["2026-10-14",0,0],["2026-10-15",0,0],["2026-10-16",0,0],["2026-10-17",0,0],["2026-10-18",0,0],["2026-10-19",0,0],["2026-10-20",0,0],["2026-10-21",0,0],["2026-10-22",0,0],["2026-10-23",0,0],["2026-10-24",0,0],["2026-10-25",0,0],["2026-10-26",0,0],["2026-10-27",0,0],["2026-10-28",0,0],["2026-10-29",0,0],["2026-10-30",0,0],["2026-10-31",0,0],["2026-11-01",0,0],["2026-11-02",0,0],["2026-11-03",5,3],["2026-11-04",0,0],["2026-11-05",0,0],["2026-11-06",3,2],["2026-11-07",0,0],["2026-11-08",0,0],["2026-11-09",0,0],["2026-11-10",7,4],["2026-11-11",28,4],["2026-11-12",25,4],["2026-11-13",4,2],["2026-11-14",4,2],["2026-11-15",4,2],["2026-11-16",1,1],["2026-11-17",8,4]]}</script>
+        </div>
+      </section>
+
+      <!-- ============ EXPERIENCE ============ -->
+      <section class="sec" id="experience">
+        <header class="sec__head">
+          <h2><i aria-hidden="true"></i>Experience</h2>
+        </header>
+        <div class="xp">
+          <article class="xp__card">
+            <p class="xp__when">Aug 2025 — Feb 2026</p>
+            <h3>Software Engineering Intern</h3>
+            <p class="xp__org">Serenico Labs · Noida, India</p>
+            <p class="xp__line">Built a spending dashboard app and a RAG chatbot for money questions.</p>
+          </article>
+          <article class="xp__card">
+            <p class="xp__when">May 2024 — Jul 2024</p>
+            <h3>Full Stack Development Intern</h3>
+            <p class="xp__org">3i Infotech · Noida, India</p>
+            <p class="xp__line">Built a scheduler used by 50+ people daily, cutting coordination by 30%.</p>
+          </article>
+          <article class="xp__card">
+            <p class="xp__when">Sep 2023 — Feb 2024</p>
+            <h3>AI Model Contributor</h3>
+            <p class="xp__org">Outlier AI · Remote</p>
+            <p class="xp__line">Refined 10,000+ training samples and built tests for model quality.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ TOOLKIT ============ -->
+      <section class="sec sec--dark" id="toolkit">
+        <header class="sec__head">
+          <h2><i aria-hidden="true"></i>Toolkit</h2>
+        </header>
+        <div class="kit" id="kit">
+          <div class="kit__card is-active">
+            <button type="button" class="kit__tab" aria-pressed="true">AI / LLM</button>
+            <ul><li>Agentic AI</li><li>LLMs</li><li>Tool Calling</li><li>MCP</li><li>RAG</li><li>Structured Outputs</li><li>LLM Evaluation</li></ul>
+          </div>
+          <div class="kit__card">
+            <button type="button" class="kit__tab" aria-pressed="false">AI Frameworks &amp; Tools</button>
+            <ul><li>LangGraph</li><li>LangChain</li><li>Ollama</li></ul>
+          </div>
+          <div class="kit__card">
+            <button type="button" class="kit__tab" aria-pressed="false">Languages</button>
+            <ul><li>Python</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li></ul>
+          </div>
+          <div class="kit__card">
+            <button type="button" class="kit__tab" aria-pressed="false">Backend &amp; Databases</button>
+            <ul><li>FastAPI</li><li>Node.js</li><li>Spring Boot</li><li>REST APIs</li><li>PostgreSQL</li><li>SQLite</li><li>MongoDB</li></ul>
+          </div>
+          <div class="kit__card">
+            <button type="button" class="kit__tab" aria-pressed="false">Cloud &amp; DevOps</button>
+            <ul><li>AWS</li><li>Docker</li><li>Git</li><li>GitHub Actions</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ EDUCATION ============ -->
+      <section class="sec sec--tight" id="education">
+        <header class="sec__head">
+          <h2><i aria-hidden="true"></i>Education</h2>
+        </header>
+        <div class="edu">
+          <div class="edu__card">
+            <p class="xp__when">2022 — 2026</p>
+            <h3>Bennett University</h3>
+            <p class="xp__org">B.Tech in Computer Science</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FAQ ============ -->
+      <section class="sec sec--tight" id="faq">
+        <header class="sec__head">
+          <h2><i aria-hidden="true"></i>FAQ</h2>
+        </header>
+        <div class="faq">
+          <details open>
+            <summary>What kind of agents do you build?</summary>
+            <p>LLM agents that plan, call tools and return structured results.</p>
+          </details>
+          <details>
+            <summary>Which stack do you work in?</summary>
+            <p>Python, TypeScript, LangGraph, FastAPI, PostgreSQL, AWS.</p>
+          </details>
+          <details>
+            <summary>Can I try something you have built?</summary>
+            <p>Yes, each project has a live demo or website.</p>
+          </details>
+          <details>
+            <summary>Are you open to new roles?</summary>
+            <p>Yes, full-time and internships. Email is fastest.</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="cta" id="contact">
+        <h2>Let's build something<br />that works</h2>
+        <div class="cta__btns">
+          <a href="https://cal.com/rahul-srivastava-l7mb5r/30min" class="btn btn--accent" id="book" target="_blank" rel="noopener">Book a call</a>
+          <a href="mailto:rahulsrivastava4143@gmail.com" class="btn btn--accent">Email me</a>
+        </div>
+        <ul class="cta__links">
+          <li><a href="tel:+918178953142">+91 81789 53142</a></li>
+          <li><a href="https://github.com/rider-codes" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="https://www.linkedin.com/in/rahul-srivastava-lkn/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="Rahul_Srivastava_Resume_2026-11-18.pdf" target="_blank" rel="noopener">Résumé ↓</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="footer__cols">
+        <div><b>Pages</b><a href="#about">About</a><a href="#work">Projects</a><a href="#experience">Experience</a></div>
+        <div><b>Elsewhere</b><a href="https://github.com/rider-codes" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/rahul-srivastava-lkn/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:rahulsrivastava4143@gmail.com">Email</a></div>
+        <div><b>Résumé</b><a href="Rahul_Srivastava_Resume_2026-11-18.pdf" target="_blank" rel="noopener">Download PDF</a></div>
+      </div>
+      <p class="footer__copy">© <span id="year">2026</span> Rahul Srivastava. All rights reserved.</p>
+      <p class="footer__mark" aria-hidden="true">Rahul Srivastava</p>
+    </footer>
+  </div>
+
+  <script src="script.js?v=34"></script>
+  <script src="activity.js?v=2" defer></script>
+</body>
+</html>
