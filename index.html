@@ -22,9 +22,22 @@
   <link rel="icon" type="image/svg+xml" href="favicon-rs.svg?v=1" />
   <script>document.documentElement.classList.add('js')</script>
   <link rel="stylesheet" href="styles.css?v=51" />
-  <link rel="stylesheet" href="swiss.css?v=25" />
+  <link rel="stylesheet" href="swiss.css?v=26" />
 </head>
 <body>
+  <!-- ============ INTRO LOADER ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__top">
+      <span class="loader__logo">RS</span>
+      <span class="loader__word" id="loaderWord">Warming up</span>
+    </div>
+    <div class="loader__mid">
+      <span class="loader__name">Rahul<br>Srivastava</span>
+      <span class="loader__count"><span id="loaderCount">000</span><i>%</i></span>
+    </div>
+    <div class="loader__bar"><span id="loaderBar"></span></div>
+  </div>
+
 
   <div class="page" id="top">
 
@@ -464,7 +477,7 @@
     </footer>
   </div>
 
-  <script src="script.js?v=37"></script>
+  <script src="script.js?v=38"></script>
   <script src="swiss.js?v=8" defer></script>
   <script src="activity.js?v=2" defer></script>
 </body>

@@ -5,8 +5,52 @@ const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
 
-// ---- No intro loader: page is ready immediately
-root.classList.add('ready');
+// ---- Intro loader: counts 0 to 100, then wipes up. Once per tab.
+(function loader() {
+  const el = document.getElementById('loader');
+  const ready = () => root.classList.add('ready');
+  if (!el) { ready(); return; }
+
+  let seen = false;
+  try { seen = sessionStorage.getItem('rs-intro') === '1'; } catch (e) { /* ignore */ }
+  if (reduced || seen) { el.remove(); ready(); return; }
+
+  const countEl = document.getElementById('loaderCount');
+  const barEl = document.getElementById('loaderBar');
+  const wordEl = document.getElementById('loaderWord');
+  const WORDS = ['Warming up', 'Loading projects', 'Wiring agents', 'Almost there'];
+  document.body.classList.add('loading');
+
+  const start = performance.now();
+  const duration = 1500;
+  let finished = false;
+
+  function finish() {
+    if (finished) return;
+    finished = true;
+    if (countEl) countEl.textContent = '100';
+    if (wordEl) wordEl.textContent = 'Ready';
+    if (barEl) barEl.style.width = '100%';
+    el.classList.add('is-done');
+    document.body.classList.remove('loading');
+    try { sessionStorage.setItem('rs-intro', '1'); } catch (e) { /* ignore */ }
+    window.setTimeout(ready, 350);
+    window.setTimeout(() => el.remove(), 1000);
+  }
+
+  function step(now) {
+    const p = Math.min((now - start) / duration, 1);
+    const value = Math.round((1 - Math.pow(1 - p, 3)) * 100);
+    if (countEl) countEl.textContent = String(value).padStart(3, '0');
+    if (wordEl) wordEl.textContent = WORDS[Math.min(WORDS.length - 1, Math.floor(p * WORDS.length))];
+    if (barEl) barEl.style.width = value + '%';
+    if (p < 1) requestAnimationFrame(step); else finish();
+  }
+
+  // never trap the page behind the loader
+  window.setTimeout(finish, 4000);
+  requestAnimationFrame(step);
+})();
 
 // ---- Toolkit: the selected group becomes the blue spotlight, the rest stay dark
 const kit = document.getElementById('kit');
