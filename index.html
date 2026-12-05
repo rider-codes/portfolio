@@ -194,7 +194,7 @@
         <article class="case" id="p-doorknock">
           <div class="case__top">
             <h3>Doorknock</h3>
-            <p class="case__cat">AI assistant<br />Solo build</p>
+            <p class="case__cat">Agentic AI<br />Solo build</p>
           </div>
           <div class="case__cols"><div class="case__main"><p class="case__lead">Find the right person. Knock with a real reason.</p><p class="case__body">An AI job-search assistant. It reads 200+ job boards, scores every match and says why, finds who to contact, and drafts emails backed by quotes.</p><ul class="case__pts">
             <li>Every claim in an email is checked against the exact quote it came from.</li>
@@ -220,7 +220,7 @@
         <article class="case" id="p-jury">
           <div class="case__top">
             <h3>Project Jury</h3>
-            <p class="case__cat">AI reviewers<br />Team of six</p>
+            <p class="case__cat">Multi-agent<br />LangGraph</p>
           </div>
           <div class="case__cols"><div class="case__main"><p class="case__body">Six AI reviewers read a GitHub project and its live site, debate it, and give a verdict (useful, unsure or not useful) with reasons.</p><ul class="case__pts">
             <li>A separate checker, with no AI in it, confirms every quoted file or demo step exists and removes any claim it can't find.</li>
@@ -244,7 +244,7 @@
         <article class="case" id="p-taskwrite">
           <div class="case__top">
             <h3>TaskWrite</h3>
-            <p class="case__cat">AI assistant<br />Runs locally</p>
+            <p class="case__cat">Agentic AI<br />Local-first</p>
           </div>
           <div class="case__cols"><div class="case__main"><p class="case__body">A local, open-source assistant that reads an assignment, lists every requirement, and does the work only after you approve the plan.</p><ul class="case__pts">
             <li>Approvals, step limits and web-safety rules are enforced in code, not left to the AI.</li>
@@ -268,7 +268,7 @@
         <article class="case" id="p-ledgerline">
           <div class="case__top">
             <h3>Ledgerline</h3>
-            <p class="case__cat">Questions and testing<br />Runs locally</p>
+            <p class="case__cat">RAG &amp; evals<br />Local-first</p>
           </div>
           <div class="case__cols"><div class="case__main"><p class="case__body">A finance tracker that runs on your computer. Import a spreadsheet file and get spending sorted automatically, learning from your corrections, plus a dashboard and an assistant you can ask questions.</p><ul class="case__pts">
             <li>Tuned on 50 hand-checked questions: finding the right data in the top 20 results went from 75% to 93% on questions it had not seen.</li>
@@ -289,7 +289,7 @@
         </article>
 
         <figure class="viz">
-          <svg viewBox="0 0 800 360" role="img" aria-label="Diagram: an assistant connected to data, apps, tools and tests">
+          <svg viewBox="0 0 800 360" role="img" aria-label="Diagram: an agent connected to RAG, MCP, tools and evals">
             <g class="viz__lines" fill="none" stroke="#2A63F0" stroke-width="3">
               <path d="M330 180 C 250 180, 230 90, 190 90"/>
               <path d="M330 180 C 250 180, 230 270, 190 270"/>
@@ -297,14 +297,14 @@
               <path d="M470 180 C 550 180, 570 270, 610 270"/>
             </g>
             <g font-family="IBM Plex Mono, monospace" font-size="24" font-weight="600" text-anchor="middle">
-              <g class="viz__node"><rect x="60" y="62" width="130" height="56" rx="12" fill="#121412" stroke="#454A45" stroke-width="3"/><text x="125" y="98" fill="#F4F1E8">DATA</text></g>
-              <g class="viz__node"><rect x="60" y="242" width="130" height="56" rx="12" fill="#121412" stroke="#454A45" stroke-width="3"/><text x="125" y="278" fill="#F4F1E8">APPS</text></g>
+              <g class="viz__node"><rect x="60" y="62" width="130" height="56" rx="12" fill="#121412" stroke="#454A45" stroke-width="3"/><text x="125" y="98" fill="#F4F1E8">RAG</text></g>
+              <g class="viz__node"><rect x="60" y="242" width="130" height="56" rx="12" fill="#121412" stroke="#454A45" stroke-width="3"/><text x="125" y="278" fill="#F4F1E8">MCP</text></g>
               <g class="viz__node"><rect x="610" y="62" width="130" height="56" rx="12" fill="#121412" stroke="#454A45" stroke-width="3"/><text x="675" y="98" fill="#F4F1E8">TOOLS</text></g>
-              <g class="viz__node"><rect x="610" y="242" width="130" height="56" rx="12" fill="#121412" stroke="#454A45" stroke-width="3"/><text x="675" y="278" fill="#F4F1E8">TESTS</text></g>
-              <g class="viz__core"><rect x="330" y="148" width="140" height="64" rx="14" fill="#2A63F0"/><text x="400" y="188" font-size="21" fill="#FFFFFF">ASSISTANT</text></g>
+              <g class="viz__node"><rect x="610" y="242" width="130" height="56" rx="12" fill="#121412" stroke="#454A45" stroke-width="3"/><text x="675" y="278" fill="#F4F1E8">EVALS</text></g>
+              <g class="viz__core"><rect x="330" y="148" width="140" height="64" rx="14" fill="#2A63F0"/><text x="400" y="188" fill="#FFFFFF">AGENT</text></g>
             </g>
           </svg>
-          <figcaption>Data · Apps · Tests</figcaption>
+          <figcaption>RAG · MCP · Evals</figcaption>
         </figure>
       </section>
 
