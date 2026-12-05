@@ -193,20 +193,6 @@ if (book) {
 }
 
 
-// ---- Hero: hover the name and a tool call shows up next to the cursor
-(function heroChip() {
-  const name = document.querySelector('.hero__name');
-  if (!name || !window.matchMedia('(hover: hover)').matches) return;
-  const chip = document.createElement('div');
-  chip.className = 'chip';
-  chip.setAttribute('aria-hidden', 'true');
-  chip.innerHTML = 'Hi, I\'m Rahul <b>nice to meet you</b>';
-  document.body.appendChild(chip);
-  name.addEventListener('mouseenter', () => chip.classList.add('on'));
-  name.addEventListener('mouseleave', () => chip.classList.remove('on'));
-  name.addEventListener('mousemove', (e) => { chip.style.left = e.clientX + 'px'; chip.style.top = e.clientY + 'px'; });
-})();
-
 // ---- Project "Try it": short simulated runs, nothing is fetched.
 // [text, status, optional 'gate' = pause until you press Approve]
 const TRIES = {
