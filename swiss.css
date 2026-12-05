@@ -611,3 +611,6 @@ html[data-tone="dark"] .faq details[open], html[data-tone="dark"] .faq details[o
 .hero__mark img { display: block; width: 100%; height: 100%; }
 .loader__name { display: inline-flex; align-items: center; gap: 12px; }
 .loader__mark { border-radius: 10px; }
+
+.nav__logo { border-radius: 0; }
+.loader__mark { border-radius: 0; }
