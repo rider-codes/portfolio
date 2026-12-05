@@ -1,22 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-wave="mint" data-bg="grey" data-tone="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rahul Srivastava</title>
-  <meta name="description" content="Rahul Srivastava — software engineer building LLM-powered agents and AI-driven backend systems. Agent orchestration, tool calling, structured outputs, and LLM evaluation. Python · TypeScript · PostgreSQL · AWS." />
+  <meta name="description" content="Rahul Srivastava — software engineer building AI assistants that get real tasks done, and the software behind them. Python · TypeScript · PostgreSQL · AWS." />
 
   <meta property="og:title" content="Rahul Srivastava" />
-  <meta property="og:description" content="LLM-powered agents and AI-driven backends. Agent orchestration, tool calling, structured outputs, LLM evaluation. Python · TypeScript · PostgreSQL · AWS." />
+  <meta property="og:description" content="AI assistants that get real tasks done, and the software behind them. Python · TypeScript · PostgreSQL · AWS." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rahul-portfolio-kappa-one.vercel.app/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#e9ecef" />
+  <link rel="canonical" href="https://rahul-portfolio-kappa-one.vercel.app/" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Rahul Srivastava","jobTitle":"AI Engineer","url":"https://rahul-portfolio-kappa-one.vercel.app/","sameAs":["https://github.com/rider-codes","https://www.linkedin.com/in/rahul-srivastava-lkn/"],"alumniOf":"Bennett University","knowsAbout":["AI assistants","Testing AI","Software engineering","Python","TypeScript"]}</script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=3" />
+  <link rel="icon" type="image/svg+xml" href="favicon-rs.svg?v=1" />
   <script>document.documentElement.classList.add('js')</script>
-  <link rel="stylesheet" href="styles.css?v=49" />
+  <link rel="stylesheet" href="styles.css?v=51" />
+  <link rel="stylesheet" href="swiss.css?v=24" />
 </head>
 <body>
   <!-- ============ INTRO LOADER ============ -->
@@ -32,6 +38,7 @@
 
     <!-- ============ NAV ============ -->
     <header class="nav">
+      <a href="#top" class="nav__logo" aria-label="Rahul Srivastava, back to top">RS</a>
       <nav class="nav__links" aria-label="Primary">
         <a href="#about">About</a>
         <a href="#work">Projects</a>
@@ -46,6 +53,15 @@
 
       <!-- ============ HERO ============ -->
       <section class="hero">
+        <div class="hero__art" aria-hidden="true">
+          <i class="shape shape--disc"></i>
+          <i class="shape shape--ring"></i>
+          <i class="shape shape--half"></i>
+          <svg class="spin" viewBox="0 0 200 200"><defs><path id="spinpath" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs><text><textPath href="#spinpath" textLength="472" lengthAdjust="spacing">AI ASSISTANTS • REAL TASKS • CHECKED ANSWERS • </textPath></text></svg>
+          <span class="spin__core">&#8599;</span>
+          <span class="sticker sticker--a">Open to work</span>
+          <span class="sticker sticker--b">4 live projects</span>
+        </div>
         <div class="hero__id">
           <div>
             <p class="hero__im">I'M</p>
@@ -53,27 +69,31 @@
           </div>
         </div>
         <div class="hero__side">
-          <svg class="hero__badge" viewBox="0 0 64 64" role="img" aria-label="Rahul Srivastava logo"><rect width="64" height="64" rx="14" fill="#121412"/><path transform="translate(-2 0)" fill="#F4F1E8" fill-rule="evenodd" d="M18 14H34C42 14 46 19 46 25C46 30 43 33.5 38.5 35L47 50H37L30 36.5H27.5V50H18ZM27.5 22V29H33C35.5 29 37 27.5 37 25.5C37 23.5 35.5 22 33 22Z"/><circle class="node" cx="50" cy="15" r="6" fill="#2a63f0"/></svg>
-          <p class="hero__tag">Agentic AI engineer. I build LLM agents and the backends behind them.</p>
+          <span class="hero__mark" role="img" aria-label="Rahul Srivastava">RS</span>
+          <p class="hero__tag">I build AI assistants that get real tasks done, and the software behind them.</p>
+          <p class="hero__hint" aria-hidden="true">Hover the name.</p>
         </div>
       </section>
+
+      <!-- ============ TICKER ============ -->
+      <div class="ticker" aria-hidden="true"><div class="ticker__row"><span>AI assistants</span><span>Real tasks</span><span>Checked answers</span><span>Tested code</span><span>Live demos</span><span>AI assistants</span><span>Real tasks</span><span>Checked answers</span><span>Tested code</span><span>Live demos</span></div></div>
 
       <!-- ============ FEATURED ============ -->
       <section class="featured" aria-label="Featured">
         <div class="featured__side">
-          <p class="mono-b">AGENTS / TOOL CALLING</p>
+          <p class="mono-b">AI ASSISTANTS / REAL TASKS</p>
           <a href="#work" class="u">Explore the work</a>
         </div>
         <div class="featured__panel">
           <div>
-            <p class="featured__title">Agents that<br /><span>finish the job</span></p>
-            <p class="featured__sub">Plan. Call tools. Check. Retry.</p>
+            <p class="featured__title">Assistants that<br /><span>finish the job</span></p>
+            <p class="featured__sub">Plan it. Do it. Check it. Fix it.</p>
           </div>
-          <ol class="trace" aria-label="Example agent run">
-            <li><span>1&nbsp; plan_task()</span><b class="ok">ok</b></li>
-            <li><span>2&nbsp; search_tool()</span><b class="ok">ok</b></li>
-            <li><span>3&nbsp; draft_outreach()</span><b class="ok">ok</b></li>
-            <li class="run"><span>4&nbsp; eval_output()</span><b>running</b></li>
+          <ol class="trace" aria-label="Example assistant run">
+            <li><span>1&nbsp; Make a plan</span><b class="ok">ok</b></li>
+            <li><span>2&nbsp; Look things up</span><b class="ok">ok</b></li>
+            <li><span>3&nbsp; Write a draft</span><b class="ok">ok</b></li>
+            <li class="run"><span>4&nbsp; Check the result</span><b>running</b></li>
           </ol>
         </div>
       </section>
@@ -85,7 +105,7 @@
         </header>
         <div class="stats">
           <div class="stat"><b>3</b><span>Roles</span></div>
-          <div class="stat stat--dark"><b>10,000<em>+</em></b><span>Samples refined</span></div>
+          <div class="stat stat--dark"><b>10,000<em>+</em></b><span>Training examples reviewed</span></div>
           <div class="stat"><b>4</b><span>Projects shipped</span></div>
           <div class="stat stat--dark"><b>50<em>+</em></b><span>Daily users</span></div>
           <div class="stat"><b>30<em>%</em></b><span>Less manual work</span></div>
@@ -99,22 +119,37 @@
           <h2><i aria-hidden="true"></i>About</h2>
         </header>
         <div class="about">
-          <p class="about__lead">I build LLM agents that plan, call tools and return results I can test.</p>
+          <p class="about__lead">I build AI assistants that make a plan, use tools and give answers I can check.</p>
           <div class="about__grid">
             <div>
               <h3>What I do</h3>
-              <p>Agent orchestration, tool calling, LLM evaluation. Python, TypeScript, PostgreSQL, AWS.</p>
+              <p>AI assistants, testing that their answers are right, and the code behind them. Python, TypeScript, PostgreSQL, AWS.</p>
             </div>
             <div>
               <h3>What I've shipped</h3>
-              <p>A <strong>job-search agent</strong>, a <strong>multi-agent review panel</strong>, a <strong>local assignment agent</strong> and a <strong>finance tracker</strong>.</p>
+              <p>A <strong>job-search assistant</strong>, a <strong>panel of AI reviewers</strong>, an <strong>assignment helper</strong> that runs on your computer and a <strong>finance tracker</strong>.</p>
             </div>
             <div>
               <h3>Where it started</h3>
-              <p>Model training at Outlier AI, then a RAG finance chatbot at Serenico Labs.</p>
+              <p>Training AI models at Outlier AI, then a chatbot that answers money questions at Serenico Labs.</p>
             </div>
           </div>
         </div>
+      </section>
+
+      <!-- ============ PROCESS ============ -->
+      <section class="sec sec--tight" id="process">
+        <header class="sec__head">
+          <h2><i aria-hidden="true"></i>How I work</h2>
+        </header>
+        <ol class="proc">
+          <li><span>01</span><h3>Define the task</h3><p>What should the assistant finish, and how will we know it did?</p></li>
+          <li><span>02</span><h3>Pick tools and limits</h3><p>Give it only the tools it needs. Set spending caps and approvals.</p></li>
+          <li><span>03</span><h3>Build a first version</h3><p>Plan, act, check, retry. Something working in days.</p></li>
+          <li><span>04</span><h3>Test it for real</h3><p>Real cases and honest scores before any demo.</p></li>
+          <li><span>05</span><h3>Add safety checks</h3><p>Check claims against sources. Drafts, never auto-sends.</p></li>
+          <li><span>06</span><h3>Launch and learn</h3><p>Go live, read the logs, fix what fails next.</p></li>
+        </ol>
       </section>
 
       <!-- ============ CAPABILITIES ============ -->
@@ -125,27 +160,27 @@
         <div class="cap">
           <article class="cap__card">
             <div class="cap__art cap__art--code" aria-hidden="true">
-              <code><span class="c-dim">tools</span> = [search, sql, email]</code>
-              <code>agent.<span class="c-hi">plan</span>(goal)</code>
-              <code>agent.<span class="c-hi">act</span>()</code>
-              <code>agent.<span class="c-hi">verify</span>()</code>
+              <code><span class="c-dim">goal:</span> find me a job</code>
+              <code>step 1: <span class="c-hi">plan</span></code>
+              <code>step 2: <span class="c-hi">do</span></code>
+              <code>step 3: <span class="c-hi">check</span></code>
             </div>
-            <h3>Agents</h3>
-            <p>Orchestration with LangGraph.</p>
+            <h3>AI assistants</h3>
+            <p>Plans and steps that run in order.</p>
           </article>
           <article class="cap__card">
             <div class="cap__art cap__art--rag" aria-hidden="true">
               <i style="--w:92%"></i><i style="--w:68%"></i><i style="--w:80%"></i><i style="--w:54%"></i><i style="--w:74%"></i>
             </div>
-            <h3>Retrieval &amp; RAG</h3>
-            <p>Answers grounded in real data.</p>
+            <h3>Answers from real data</h3>
+            <p>Look up the facts first, then answer.</p>
           </article>
           <article class="cap__card">
             <div class="cap__art cap__art--eval" aria-hidden="true">
               <i style="--h:38%"></i><i style="--h:58%"></i><i style="--h:76%"></i><i style="--h:92%"></i>
             </div>
-            <h3>Evaluation</h3>
-            <p>Tests for model quality.</p>
+            <h3>Testing</h3>
+            <p>Checks that the AI gets it right.</p>
           </article>
         </div>
       </section>
@@ -159,16 +194,19 @@
         <article class="case" id="p-doorknock">
           <div class="case__top">
             <h3>Doorknock</h3>
-            <p class="case__cat">// Agentic AI<br />// Solo build</p>
+            <p class="case__cat">AI assistant<br />Solo build</p>
           </div>
-          <p class="case__lead">Find the right person. Knock with a real reason.</p>
-          <p class="case__body">An AI job-search agent. Reads 200+ job boards, scores every match with a reason, finds who to contact, and drafts emails backed by quotes.</p>
-          <ul class="case__pts">
-            <li>Every email claim is checked in code against a verbatim quote.</li>
-            <li>Drafts only. Nothing is ever sent automatically.</li>
-            <li>Per-task model routing with automatic fallbacks, and 150 automated tests.</li>
-          </ul>
-          <img class="shot" src="img/doorknock-landing.webp" width="1600" height="815" decoding="async" alt="Doorknock home page: the headline 'Find the right person. Knock with a real reason.', a four-step flow from resume to scored matches to a person to a draft, and three trust points: drafts only, facts you can check, scores that explain themselves." />
+          <div class="case__cols"><div class="case__main"><p class="case__lead">Find the right person. Knock with a real reason.</p><p class="case__body">An AI job-search assistant. It reads 200+ job boards, scores every match and says why, finds who to contact, and drafts emails backed by quotes.</p><ul class="case__pts">
+            <li>Every claim in an email is checked against the exact quote it came from.</li>
+            <li>It only writes drafts. Nothing is ever sent for you.</li>
+            <li>Picks the best AI model for each task, with backups if one fails. 150 automated tests.</li>
+          </ul><div class="try" data-try="doorknock"><div class="try__bar"><b>Try it</b><span>Simulated run</span><button class="try__btn" type="button">Run</button></div><ol class="try__log" aria-live="polite"></ol></div></div><div class="case__side"><a class="shotlink" href="https://doorknock-1kn9.onrender.com" target="_blank" rel="noopener noreferrer" aria-label="Open the Doorknock live site in a new tab"><span class="shotlink__bar" aria-hidden="true"><i></i><i></i><i></i><em>doorknock-1kn9.onrender.com</em></span><img class="shot" src="img/doorknock-landing.webp" width="1600" height="815" decoding="async" alt="Doorknock home page: the headline 'Find the right person. Knock with a real reason.', a four-step flow from resume to scored matches to a person to a draft, and three trust points: drafts only, facts you can check, scores that explain themselves." /><span class="shotlink__cta" aria-hidden="true">Open live site ↗</span></a></div></div>
+          
+          
+          
+          
+          
+          
           <ul class="tags">
             <li>Python</li><li>FastAPI</li><li>React</li><li>TypeScript</li><li>SQLite</li><li>Docker</li><li>OpenRouter</li><li>Render</li><li>pytest</li>
           </ul>
@@ -182,17 +220,20 @@
         <article class="case" id="p-jury">
           <div class="case__top">
             <h3>Project Jury</h3>
-            <p class="case__cat">// Multi-agent<br />// LangGraph</p>
+            <p class="case__cat">AI reviewers<br />Team of six</p>
           </div>
-          <p class="case__body">A panel of six LLM reviewer personas that read a GitHub repo and live site, debate, and return useful / unsure / not useful verdicts with reasons.</p>
-          <ul class="case__pts">
-            <li>A model-free verifier checks every claim's quoted file or demo step and drops any it cannot find.</li>
-            <li>The debate runs in a LangGraph graph with a code-based router, under a per-review token budget.</li>
-            <li>169 automated tests and an eval set of 3 cases run against real models.</li>
-          </ul>
-          <img class="shot" src="img/project-jury-landing.webp?v=2" width="1600" height="813" decoding="async" alt="Project Jury home page: the headline 'Is your project useful? Ask a jury.' above six illustrated AI reviewers, from senior engineer to open-source maintainer, linked to a GitHub repo they read." />
+          <div class="case__cols"><div class="case__main"><p class="case__body">Six AI reviewers read a GitHub project and its live site, debate it, and give a verdict (useful, unsure or not useful) with reasons.</p><ul class="case__pts">
+            <li>A separate checker, with no AI in it, confirms every quoted file or demo step exists and removes any claim it can't find.</li>
+            <li>The debate runs step by step, with a spending cap on every review.</li>
+            <li>169 automated tests, plus 3 test cases run against real AI models.</li>
+          </ul><div class="try" data-try="jury"><div class="try__bar"><b>Try it</b><span>Simulated run</span><button class="try__btn" type="button">Run</button></div><ol class="try__log" aria-live="polite"></ol></div></div><div class="case__side"><a class="shotlink" href="https://project-jury.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Open the Project Jury live site in a new tab"><span class="shotlink__bar" aria-hidden="true"><i></i><i></i><i></i><em>project-jury.onrender.com</em></span><img class="shot" src="img/project-jury-landing.webp?v=2" width="1600" height="813" decoding="async" alt="Project Jury home page: the headline 'Is your project useful? Ask a jury.' above six illustrated AI reviewers, from senior engineer to open-source maintainer, linked to a GitHub repo they read." /><span class="shotlink__cta" aria-hidden="true">Open live site ↗</span></a></div></div>
+          
+          
+          
+          
+          
           <ul class="tags">
-            <li>Python</li><li>FastAPI</li><li>LangGraph</li><li>SQLite</li><li>Next.js</li><li>Docker</li>
+            <li>Python</li><li>FastAPI</li><li>Step-by-step flows</li><li>SQLite</li><li>Next.js</li><li>Docker</li>
           </ul>
           <div class="case__links">
             <a class="case__link" href="https://project-jury.onrender.com/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
@@ -203,17 +244,20 @@
         <article class="case" id="p-taskwrite">
           <div class="case__top">
             <h3>TaskWrite</h3>
-            <p class="case__cat">// Agentic AI<br />// Local-first</p>
+            <p class="case__cat">AI assistant<br />Runs locally</p>
           </div>
-          <p class="case__body">A local, open-source agent that reads an assignment, lists every requirement, and completes it only after you approve the plan.</p>
-          <ul class="case__pts">
-            <li>Approvals, step budgets and an SSRF guard are enforced in backend code, not prompts.</li>
-            <li>Gmail drafts and Google Docs through MCP, with only a draft tool and a create tool exposed.</li>
-            <li>420+ automated tests and 30 synthetic evaluation cases.</li>
-          </ul>
-          <img class="shot" src="img/taskwrite-landing.webp" width="1600" height="815" decoding="async" alt="TaskWrite home page: the headline 'Let TaskWrite complete it.' surrounded by cards for an assignment, a plan step waiting for approval, a step budget, tool toggles, generated code and an email saved as a draft only." />
+          <div class="case__cols"><div class="case__main"><p class="case__body">A local, open-source assistant that reads an assignment, lists every requirement, and does the work only after you approve the plan.</p><ul class="case__pts">
+            <li>Approvals, step limits and web-safety rules are enforced in code, not left to the AI.</li>
+            <li>Can save Gmail drafts and create Google Docs, and nothing more.</li>
+            <li>420+ automated tests and 30 made-up test assignments.</li>
+          </ul><div class="try" data-try="taskwrite"><div class="try__bar"><b>Try it</b><span>Simulated run</span><button class="try__btn" type="button">Run</button></div><ol class="try__log" aria-live="polite"></ol></div></div><div class="case__side"><a class="shotlink" href="https://task-write.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open the TaskWrite live site in a new tab"><span class="shotlink__bar" aria-hidden="true"><i></i><i></i><i></i><em>task-write.vercel.app</em></span><img class="shot" src="img/taskwrite-landing.webp" width="1600" height="815" decoding="async" alt="TaskWrite home page: the headline 'Let TaskWrite complete it.' surrounded by cards for an assignment, a plan step waiting for approval, a step budget, tool toggles, generated code and an email saved as a draft only." /><span class="shotlink__cta" aria-hidden="true">Open live site ↗</span></a></div></div>
+          
+          
+          
+          
+          
           <ul class="tags">
-            <li>Python</li><li>FastAPI</li><li>LangGraph</li><li>MCP</li><li>SQLite</li><li>Docker</li>
+            <li>Python</li><li>FastAPI</li><li>Step-by-step flows</li><li>Gmail and Docs link</li><li>SQLite</li><li>Docker</li>
           </ul>
           <div class="case__links">
             <a class="case__link" href="https://task-write.vercel.app/" target="_blank" rel="noopener noreferrer">Website ↗</a>
@@ -224,16 +268,19 @@
         <article class="case" id="p-ledgerline">
           <div class="case__top">
             <h3>Ledgerline</h3>
-            <p class="case__cat">// RAG &amp; evals<br />// Local-first</p>
+            <p class="case__cat">Questions and testing<br />Runs locally</p>
           </div>
-          <p class="case__body">A local-first finance tracker with CSV import, auto-categorization that learns from corrections, a dashboard and a spending assistant.</p>
-          <ul class="case__pts">
-            <li>Retrieval tuned on a hand-labelled 50-question eval: recall@20 from 0.75 to 0.93 on held-out questions.</li>
-            <li>Public demo with a private sandbox per visitor, and 54 automated tests.</li>
-          </ul>
-          <img class="shot" src="img/ledgerline-landing.webp" width="1600" height="815" decoding="async" alt="Ledgerline home page: the headline 'See where your money went. Just ask.' beside a dashboard with monthly spending bars, a category breakdown and recent transactions." />
+          <div class="case__cols"><div class="case__main"><p class="case__body">A finance tracker that runs on your computer. Import a spreadsheet file and get spending sorted automatically, learning from your corrections, plus a dashboard and an assistant you can ask questions.</p><ul class="case__pts">
+            <li>Tuned on 50 hand-checked questions: finding the right data in the top 20 results went from 75% to 93% on questions it had not seen.</li>
+            <li>The public demo gives each visitor a private sandbox. 54 automated tests.</li>
+          </ul><div class="try" data-try="ledgerline"><div class="try__bar"><b>Try it</b><span>Simulated run</span><button class="try__btn" type="button">Run</button></div><ol class="try__log" aria-live="polite"></ol></div></div><div class="case__side"><a class="shotlink" href="https://ledgerline-iglk.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Open the Ledgerline live site in a new tab"><span class="shotlink__bar" aria-hidden="true"><i></i><i></i><i></i><em>ledgerline-iglk.onrender.com</em></span><img class="shot" src="img/ledgerline-landing.webp" width="1600" height="815" decoding="async" alt="Ledgerline home page: the headline 'See where your money went. Just ask.' beside a dashboard with monthly spending bars, a category breakdown and recent transactions." /><span class="shotlink__cta" aria-hidden="true">Open live site ↗</span></a></div></div>
+          
+          
+          
+          
+          
           <ul class="tags">
-            <li>Node.js</li><li>Express</li><li>SQLite</li><li>JavaScript</li><li>Ollama</li>
+            <li>Node.js</li><li>Express</li><li>SQLite</li><li>JavaScript</li><li>Local AI model</li>
           </ul>
           <div class="case__links">
             <a class="case__link" href="https://ledgerline-iglk.onrender.com/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
@@ -242,7 +289,7 @@
         </article>
 
         <figure class="viz">
-          <svg viewBox="0 0 800 360" role="img" aria-label="Diagram: an agent connected to RAG, MCP, tools and evals">
+          <svg viewBox="0 0 800 360" role="img" aria-label="Diagram: an assistant connected to data, apps, tools and tests">
             <g class="viz__lines" fill="none" stroke="#2A63F0" stroke-width="3">
               <path d="M330 180 C 250 180, 230 90, 190 90"/>
               <path d="M330 180 C 250 180, 230 270, 190 270"/>
@@ -250,14 +297,14 @@
               <path d="M470 180 C 550 180, 570 270, 610 270"/>
             </g>
             <g font-family="IBM Plex Mono, monospace" font-size="24" font-weight="600" text-anchor="middle">
-              <g class="viz__node"><rect x="60" y="62" width="130" height="56" rx="12" fill="#121412" stroke="#454A45" stroke-width="3"/><text x="125" y="98" fill="#F4F1E8">RAG</text></g>
-              <g class="viz__node"><rect x="60" y="242" width="130" height="56" rx="12" fill="#121412" stroke="#454A45" stroke-width="3"/><text x="125" y="278" fill="#F4F1E8">MCP</text></g>
+              <g class="viz__node"><rect x="60" y="62" width="130" height="56" rx="12" fill="#121412" stroke="#454A45" stroke-width="3"/><text x="125" y="98" fill="#F4F1E8">DATA</text></g>
+              <g class="viz__node"><rect x="60" y="242" width="130" height="56" rx="12" fill="#121412" stroke="#454A45" stroke-width="3"/><text x="125" y="278" fill="#F4F1E8">APPS</text></g>
               <g class="viz__node"><rect x="610" y="62" width="130" height="56" rx="12" fill="#121412" stroke="#454A45" stroke-width="3"/><text x="675" y="98" fill="#F4F1E8">TOOLS</text></g>
-              <g class="viz__node"><rect x="610" y="242" width="130" height="56" rx="12" fill="#121412" stroke="#454A45" stroke-width="3"/><text x="675" y="278" fill="#F4F1E8">EVALS</text></g>
-              <g class="viz__core"><rect x="330" y="148" width="140" height="64" rx="14" fill="#2A63F0"/><text x="400" y="188" fill="#FFFFFF">AGENT</text></g>
+              <g class="viz__node"><rect x="610" y="242" width="130" height="56" rx="12" fill="#121412" stroke="#454A45" stroke-width="3"/><text x="675" y="278" fill="#F4F1E8">TESTS</text></g>
+              <g class="viz__core"><rect x="330" y="148" width="140" height="64" rx="14" fill="#2A63F0"/><text x="400" y="188" font-size="21" fill="#FFFFFF">ASSISTANT</text></g>
             </g>
           </svg>
-          <figcaption>RAG · MCP · Evals</figcaption>
+          <figcaption>Data · Apps · Tests</figcaption>
         </figure>
       </section>
 
@@ -311,7 +358,7 @@
             <p class="xp__when">Aug 2025 — Feb 2026</p>
             <h3>Software Engineering Intern</h3>
             <p class="xp__org">Serenico Labs · Noida, India</p>
-            <p class="xp__line">Built a spending dashboard app and a RAG chatbot for money questions.</p>
+            <p class="xp__line">Built a spending dashboard app and a chatbot that answers money questions from real data.</p>
           </article>
           <article class="xp__card">
             <p class="xp__when">May 2024 — Jul 2024</p>
@@ -323,7 +370,7 @@
             <p class="xp__when">Sep 2023 — Feb 2024</p>
             <h3>AI Model Contributor</h3>
             <p class="xp__org">Outlier AI · Remote</p>
-            <p class="xp__line">Refined 10,000+ training samples and built tests for model quality.</p>
+            <p class="xp__line">Reviewed 10,000+ training examples and built tests for model quality.</p>
           </article>
         </div>
       </section>
@@ -335,24 +382,24 @@
         </header>
         <div class="kit" id="kit">
           <div class="kit__card is-active">
-            <button type="button" class="kit__tab" aria-pressed="true">AI / LLM</button>
-            <ul><li>Agentic AI</li><li>LLMs</li><li>Tool Calling</li><li>MCP</li><li>RAG</li><li>Structured Outputs</li><li>LLM Evaluation</li></ul>
+            <button type="button" class="kit__tab" aria-pressed="true">AI</button>
+            <ul><li>AI assistants</li><li>Language models</li><li>Using tools</li><li>Connecting apps</li><li>Looking up facts</li><li>Neat, set-format answers</li><li>Testing AI</li></ul>
           </div>
           <div class="kit__card">
-            <button type="button" class="kit__tab" aria-pressed="false">AI Frameworks &amp; Tools</button>
-            <ul><li>LangGraph</li><li>LangChain</li><li>Ollama</li></ul>
+            <button type="button" class="kit__tab" aria-pressed="false">AI building blocks</button>
+            <ul><li>Step-by-step flows</li><li>Flow builders</li><li>Local AI models</li></ul>
           </div>
           <div class="kit__card">
             <button type="button" class="kit__tab" aria-pressed="false">Languages</button>
             <ul><li>Python</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li></ul>
           </div>
           <div class="kit__card">
-            <button type="button" class="kit__tab" aria-pressed="false">Backend &amp; Databases</button>
-            <ul><li>FastAPI</li><li>Node.js</li><li>Spring Boot</li><li>REST APIs</li><li>PostgreSQL</li><li>SQLite</li><li>MongoDB</li></ul>
+            <button type="button" class="kit__tab" aria-pressed="false">Servers and data</button>
+            <ul><li>FastAPI</li><li>Node.js</li><li>Spring Boot</li><li>Web APIs</li><li>PostgreSQL</li><li>SQLite</li><li>MongoDB</li></ul>
           </div>
           <div class="kit__card">
-            <button type="button" class="kit__tab" aria-pressed="false">Cloud &amp; DevOps</button>
-            <ul><li>AWS</li><li>Docker</li><li>Git</li><li>GitHub Actions</li></ul>
+            <button type="button" class="kit__tab" aria-pressed="false">Cloud and shipping</button>
+            <ul><li>AWS</li><li>Docker</li><li>Git</li><li>Automatic checks</li></ul>
           </div>
         </div>
       </section>
@@ -378,12 +425,12 @@
         </header>
         <div class="faq">
           <details open>
-            <summary>What kind of agents do you build?</summary>
-            <p>LLM agents that plan, call tools and return structured results.</p>
+            <summary>What do you build?</summary>
+            <p>AI assistants that make a plan, use tools and give results you can check.</p>
           </details>
           <details>
-            <summary>Which stack do you work in?</summary>
-            <p>Python, TypeScript, LangGraph, FastAPI, PostgreSQL, AWS.</p>
+            <summary>Which tools do you use?</summary>
+            <p>Python, TypeScript, FastAPI, PostgreSQL and AWS, plus tools for building step-by-step AI flows.</p>
           </details>
           <details>
             <summary>Can I try something you have built?</summary>
@@ -395,6 +442,8 @@
           </details>
         </div>
       </section>
+
+      <div class="ticker ticker--rev" aria-hidden="true"><div class="ticker__row"><span>Plan it</span><span>Do it</span><span>Check it</span><span>Fix it</span><span>Ship it</span><span>Plan it</span><span>Do it</span><span>Check it</span><span>Fix it</span><span>Ship it</span></div></div>
 
       <!-- ============ CONTACT ============ -->
       <section class="cta" id="contact">
@@ -420,11 +469,11 @@
         <div><b>Résumé</b><a href="Rahul_Srivastava_Resume_2026-11-18.pdf" target="_blank" rel="noopener">Download PDF</a></div>
       </div>
       <p class="footer__copy">© <span id="year">2026</span> Rahul Srivastava. All rights reserved.</p>
-      <p class="footer__mark" aria-hidden="true">Rahul Srivastava</p>
     </footer>
   </div>
 
-  <script src="script.js?v=34"></script>
+  <script src="script.js?v=36"></script>
+  <script src="swiss.js?v=7" defer></script>
   <script src="activity.js?v=2" defer></script>
 </body>
 </html>
