@@ -16,7 +16,7 @@
     return list.some((x) => x[0] === v) ? v : fallback;
   };
   const savedWave = read('rs-wave', WAVES, 'mint');
-  const savedBg = read('rs-bg', BGS, 'grey');
+  const savedBg = read('rs-bg', BGS, 'mint');
 
   const bar = document.createElement('div');
   bar.className = 'waves';
