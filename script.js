@@ -13,6 +13,7 @@ if (year) year.textContent = new Date().getFullYear();
 
   let seen = false;
   try { seen = sessionStorage.getItem('rs-intro') === '1'; } catch (e) { /* ignore */ }
+  if (new URLSearchParams(location.search).has('intro')) seen = false;
   if (reduced || seen) { el.remove(); ready(); return; }
 
   const countEl = document.getElementById('loaderCount');
