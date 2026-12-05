@@ -5,48 +5,8 @@ const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
 
-// ---- Intro loader: counts 0 to 100, then wipes up. Once per tab.
-(function loader() {
-  const el = document.getElementById('loader');
-  const ready = () => root.classList.add('ready');
-  if (!el) { ready(); return; }
-
-  let seen = false;
-  try { seen = sessionStorage.getItem('rs-intro') === '1'; } catch (e) { /* ignore */ }
-  if (reduced || seen) { el.remove(); ready(); return; }
-
-  const countEl = document.getElementById('loaderCount');
-  const barEl = document.getElementById('loaderBar');
-  document.body.classList.add('loading');
-
-  const start = performance.now();
-  const duration = 1300;
-  let finished = false;
-
-  function finish() {
-    if (finished) return;
-    finished = true;
-    if (countEl) countEl.textContent = '100';
-    if (barEl) barEl.style.width = '100%';
-    el.classList.add('is-done');
-    document.body.classList.remove('loading');
-    try { sessionStorage.setItem('rs-intro', '1'); } catch (e) { /* ignore */ }
-    window.setTimeout(ready, 350);
-    window.setTimeout(() => el.remove(), 1000);
-  }
-
-  function step(now) {
-    const p = Math.min((now - start) / duration, 1);
-    const value = Math.round((1 - Math.pow(1 - p, 3)) * 100);
-    if (countEl) countEl.textContent = value;
-    if (barEl) barEl.style.width = value + '%';
-    if (p < 1) requestAnimationFrame(step); else finish();
-  }
-
-  // never trap the page behind the loader
-  window.setTimeout(finish, 4000);
-  requestAnimationFrame(step);
-})();
+// ---- No intro loader: page is ready immediately
+root.classList.add('ready');
 
 // ---- Toolkit: the selected group becomes the blue spotlight, the rest stay dark
 const kit = document.getElementById('kit');

@@ -556,3 +556,10 @@ html[data-tone="dark"] .faq details[open], html[data-tone="dark"] .faq details[o
 .viz__core rect { fill: var(--accent); }
 .viz__core text { fill: var(--on-accent); }
 .cap__art--code .c-hi { color: var(--accent-dk); }
+
+/* project previews: still, no hover motion */
+.shotlink, .shotlink .shot, .shotlink__cta { transition: none !important; }
+.shotlink:hover { transform: none; box-shadow: none; opacity: 1; }
+.shotlink:hover .shot { transform: none; }
+.shotlink__cta, .shotlink:hover .shotlink__cta { opacity: 1; transform: none; }
+.case__side { position: static; }
