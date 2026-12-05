@@ -614,3 +614,16 @@ html[data-tone="dark"] .faq details[open], html[data-tone="dark"] .faq details[o
 
 .nav__logo { border-radius: 0; }
 .loader__mark { border-radius: 0; }
+
+/* loader fix: shapes live in the space above the count, never on top of it */
+.loader__mid { margin-top: auto; }
+.loader__shapes { inset: 84px 0 clamp(190px, 34vh, 340px) 0; }
+.loader__shapes .ls { width: clamp(80px, 14vw, 190px); height: clamp(80px, 14vw, 190px); }
+.ls--half { height: clamp(40px, 7vw, 95px) !important; }
+.ls--dot { width: clamp(28px, 5vw, 60px) !important; height: clamp(28px, 5vw, 60px) !important; }
+@media (max-width: 760px) {
+  .loader__shapes .ls { width: 84px; height: 84px; }
+  .ls--half { height: 42px !important; }
+  .ls--dot { width: 30px !important; height: 30px !important; }
+  .loader__role { font-size: 18px; }
+}
